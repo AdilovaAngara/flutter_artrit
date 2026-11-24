@@ -10,7 +10,6 @@ import 'package:artrit/theme.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:media_store_plus/media_store_plus.dart';
 import 'package:provider/provider.dart';
-import 'api/base_client.dart';
 import 'my_functions.dart';
 
 
