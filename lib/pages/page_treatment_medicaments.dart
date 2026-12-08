@@ -1,5 +1,5 @@
 import 'package:artrit/pages/page_treatment_medicaments_edit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_treatment_medicaments.dart';
 import '../data/data_treatment_medicaments.dart';
 import '../my_functions.dart';

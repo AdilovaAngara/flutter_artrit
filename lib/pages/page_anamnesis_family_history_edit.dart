@@ -3,7 +3,7 @@ import 'package:artrit/data/data_anamnesis_family_history.dart';
 import 'package:artrit/data/data_spr_relatives.dart';
 import 'package:artrit/theme.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_spr.dart';
 import '../data/data_spr_item.dart';
 import '../my_functions.dart';

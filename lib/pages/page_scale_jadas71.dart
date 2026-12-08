@@ -1,7 +1,7 @@
 import 'package:artrit/api/api_scale_jadas71.dart';
 import 'package:artrit/data/data_scale_jadas71.dart';
 import 'package:artrit/widget_another/label_join_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../data/data_scale_result.dart';
 import '../my_functions.dart';
 import '../roles.dart';
@@ -97,7 +97,7 @@ class _PageScaleJadas71State extends State<PageScaleJadas71> {
       builder: (BuildContext context) {
         return ShowDialogDelete(
           onConfirm: () async {
-            String recordId = _thisData![index].id!;
+            String recordId = _thisData![index].id;
             await _api.delete(
                 patientsId: _patientsId,
                 recordId: recordId);

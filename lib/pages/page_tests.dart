@@ -5,7 +5,7 @@ import 'package:artrit/pages/page_tests_biochemical.dart';
 import 'package:artrit/pages/page_tests_clinical.dart';
 import 'package:artrit/pages/page_tests_immunology.dart';
 import 'package:artrit/pages/page_tests_other.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_spr.dart';
 import '../api/api_tests_immunology.dart';
 import '../data/data_tests_biochemical_list.dart';

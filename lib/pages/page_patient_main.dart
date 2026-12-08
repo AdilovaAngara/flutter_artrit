@@ -4,7 +4,7 @@ import 'package:artrit/pages/page_patient_edit.dart';
 import 'package:artrit/pages/page_questionnaire.dart';
 import 'package:artrit/roles.dart';
 import 'package:collection/collection.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_inspections.dart';
 import '../api/api_inspections_photo.dart';
 import '../api/api_patient.dart';

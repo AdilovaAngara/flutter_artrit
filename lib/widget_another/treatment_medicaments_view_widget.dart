@@ -1,5 +1,5 @@
 import 'package:artrit/my_functions.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../data/data_treatment_medicaments.dart';
 import 'label_join_widget.dart';
 

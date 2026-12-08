@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 
 /// У labelStyle и inputTextStyle всегда должен быть одинаковый размер шрифта

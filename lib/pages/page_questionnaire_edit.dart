@@ -1,6 +1,6 @@
 import 'package:artrit/api/api_questionnaire.dart';
 import 'package:artrit/widgets/checkbox_group_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../data/data_questionnaire.dart';
 import '../my_functions.dart';
 import '../roles.dart';

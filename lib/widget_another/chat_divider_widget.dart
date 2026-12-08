@@ -1,5 +1,5 @@
 import 'package:artrit/my_functions.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../theme.dart';
 
 class ChatDividerWidget extends StatelessWidget {

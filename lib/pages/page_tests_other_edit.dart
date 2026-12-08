@@ -2,7 +2,7 @@ import 'package:artrit/api/api_tests_other.dart';
 import 'package:artrit/data/data_spr_item.dart';
 import 'package:artrit/data/data_tests_other.dart';
 import 'package:collection/collection.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_spr.dart';
 import '../data/data_result.dart';
 import '../data/data_tests_options.dart';

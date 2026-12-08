@@ -1,6 +1,6 @@
 import 'package:artrit/data/data_spr_item.dart';
 import 'package:collection/collection.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_spr.dart';
 import '../api/api_treatment_medicaments.dart';
 import '../data/data_result.dart';

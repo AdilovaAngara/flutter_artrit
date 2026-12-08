@@ -4,12 +4,12 @@ import 'package:artrit/secure_storage.dart';
 import 'package:artrit/widgets/audio_provider.dart';
 import 'package:artrit/widgets/chat_provider.dart';
 import 'package:artrit/widgets/notifications_provider.dart';
-import 'package:flutter/material.dart';
 import 'package:artrit/routes.dart';
 import 'package:artrit/theme.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:media_store_plus/media_store_plus.dart';
 import 'package:provider/provider.dart';
+import 'api/base_client.dart';
 import 'my_functions.dart';
 
 
@@ -34,9 +34,9 @@ void main() async {
   );
 
   // Этот код отключает проверку сертификата (только для тестирования, если андроид ругается на сертификат)
-  // if (BaseClient().isTest) {
-  //   HttpOverrides.global = MyHttpOverrides();
-  // }
+  if (BaseClient().isTest) {
+    HttpOverrides.global = MyHttpOverrides();
+  }
 
   int role = await getUserRole();
   String login = await readSecureData(SecureKey.login);
@@ -87,11 +87,7 @@ class Main extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      localizationsDelegates: [
-        GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-      ],
+      localizationsDelegates: GlobalMaterialLocalizations.delegates,
       supportedLocales: [
         Locale('en', 'US'), // Английский
         Locale('ru', 'RU'), // Русский

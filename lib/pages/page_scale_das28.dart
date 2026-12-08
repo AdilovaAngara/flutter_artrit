@@ -1,5 +1,5 @@
 import 'package:artrit/api/api_scale_das28.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../data/data_scale_das28.dart';
 import '../data/data_scale_result.dart';
 import '../my_functions.dart';
@@ -97,7 +97,7 @@ class _PageScaleDas28State extends State<PageScaleDas28> {
       builder: (BuildContext context) {
         return ShowDialogDelete(
           onConfirm: () async {
-            String recordId = _thisData![index].id!;
+            String recordId = _thisData![index].id;
             await _api.delete(
                 patientsId: _patientsId,
                 recordId: recordId);

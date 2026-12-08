@@ -9,7 +9,7 @@ import 'package:artrit/pages/page_anamnesis_concomitants.dart';
 import 'package:artrit/pages/page_anamnesis_disease_anamnesis_edit.dart';
 import 'package:artrit/pages/page_anamnesis_family_history_edit.dart';
 import 'package:artrit/theme.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../secure_storage.dart';
 import '../widgets/app_bar_widget.dart';
 import '../widgets/list_tile_widget.dart';

@@ -1,5 +1,5 @@
 import 'package:artrit/pages/page_tuberculosis_edit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_tuberculosis.dart';
 import '../data/data_tuberculosis.dart';
 import '../my_functions.dart';

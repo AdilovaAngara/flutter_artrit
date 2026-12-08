@@ -1,6 +1,6 @@
 import 'package:artrit/widgets/future_builder_document.dart';
 import 'package:artrit/widgets/viewer_video_file.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_pdfview/flutter_pdfview.dart';
 import 'dart:io'; // Для работы с File
 import '../file_methods.dart';

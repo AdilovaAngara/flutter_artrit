@@ -5,7 +5,7 @@ import 'package:artrit/pages/page_patient_register.dart';
 import 'package:artrit/pages/page_questionnaire_edit.dart';
 import 'package:artrit/widgets/button_widget.dart';
 import 'package:artrit/widgets/notifications_provider.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import '../data/data_login.dart';
 import '../my_functions.dart';

@@ -1,5 +1,5 @@
 import 'package:artrit/data/data_treatment_rehabilitations.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'label_join_widget.dart';
 
 class TreatmentRehabilitationsViewWidget extends StatefulWidget {

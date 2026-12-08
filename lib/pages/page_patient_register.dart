@@ -4,7 +4,7 @@ import 'package:artrit/data/data_patient_register.dart';
 import 'package:artrit/data/data_spr_doctors.dart';
 import 'package:artrit/data/data_spr_hospitals.dart';
 import 'package:flutter/gestures.dart' show TapGestureRecognizer;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../data/data_diagnoses.dart';
 import '../data/data_result.dart';
 import '../data/data_spr_diagnoses.dart';

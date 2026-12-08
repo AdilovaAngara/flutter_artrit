@@ -2,7 +2,7 @@ import 'package:artrit/api/api_researches_tuberculin.dart';
 import 'package:artrit/api/api_spr.dart';
 import 'package:artrit/data/data_researches_tuberculin.dart';
 import 'package:artrit/data/data_spr_item.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../data/data_spr_research_tuberculin_result.dart';
 import '../data/data_spr_research_tuberculin_type.dart';
 import '../my_functions.dart';

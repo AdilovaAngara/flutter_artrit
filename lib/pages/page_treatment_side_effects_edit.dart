@@ -1,6 +1,6 @@
 import 'package:artrit/api/api_treatment_side_effects.dart';
 import 'package:artrit/data/data_treatment_side_effects.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_spr.dart';
 import '../data/data_spr_item.dart';
 import '../data/data_spr_side_effects.dart';

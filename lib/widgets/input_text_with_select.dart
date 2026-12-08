@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import '../my_functions.dart';
 import '../theme.dart'; // Предполагается, что стили определены в theme.dart

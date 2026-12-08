@@ -1,6 +1,6 @@
 import 'package:artrit/api/api_anamnesis_concomitants.dart';
 import 'package:artrit/data/data_anamnesis_concomitants.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../my_functions.dart';
 import '../roles.dart';
 import '../secure_storage.dart';

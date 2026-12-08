@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../data/data_chat_messages.dart';
 
 class ChatDividerNewMessageWidget extends StatelessWidget {

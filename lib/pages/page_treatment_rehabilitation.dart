@@ -1,7 +1,7 @@
 import 'package:artrit/api/api_treatment_rehabilitations.dart';
 import 'package:artrit/data/data_treatment_rehabilitations.dart';
 import 'package:artrit/pages/page_treatment_rehabilitation_edit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../my_functions.dart';
 import '../roles.dart';
 import '../secure_storage.dart';

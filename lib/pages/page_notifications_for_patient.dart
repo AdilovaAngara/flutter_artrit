@@ -1,6 +1,6 @@
 import 'package:artrit/data/data_notifications.dart';
 import 'package:artrit/theme.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_notifications.dart';
 import '../my_functions.dart';
 import '../roles.dart';

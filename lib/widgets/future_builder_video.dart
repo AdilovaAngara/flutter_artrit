@@ -1,5 +1,5 @@
 import 'package:artrit/widgets/viewer_video_file.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'dart:typed_data';
 import '../api/base_client.dart';
 import '../pages/page_settings.dart';

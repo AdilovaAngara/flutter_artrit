@@ -1,5 +1,5 @@
 import 'package:artrit/pages/page_tests_clinical_edit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_tests_clinical.dart';
 import '../data/data_tests_clinical.dart';
 import '../data/data_tests_clinical_list.dart';

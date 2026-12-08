@@ -1,7 +1,7 @@
 import 'package:artrit/api/api_spr.dart';
 import 'package:artrit/widgets/widget_input_multi_select.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_tuberculosis.dart';
 import '../data/data_spr_drugs.dart';
 import '../data/data_spr_item.dart';

@@ -2,7 +2,7 @@ import 'dart:io';
 import 'package:artrit/api/api_vaccination.dart';
 import 'package:artrit/data/data_spr_item.dart';
 import 'package:artrit/data/data_vaccination.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_spr.dart';
 import '../data/data_spr_vaccination.dart';
 import '../my_functions.dart';

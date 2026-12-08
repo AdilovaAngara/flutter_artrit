@@ -5,7 +5,7 @@ import 'package:artrit/pages/page_researches_epicrisis.dart';
 import 'package:artrit/pages/page_researches_list.dart';
 import 'package:artrit/pages/page_researches_other.dart';
 import 'package:artrit/pages/page_researches_tuberculin.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_researches_epicrisis.dart';
 import '../api/api_researches_tuberculin.dart';
 import '../data/data_researches_epicrisis.dart';

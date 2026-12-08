@@ -2,7 +2,7 @@ import 'package:artrit/api/api_notifications_settings.dart';
 import 'package:artrit/data/data_spr_frequency.dart';
 import 'package:artrit/data/data_spr_sections.dart';
 import 'package:artrit/pages/page_notifications_settings_edit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_patients.dart';
 import '../api/api_spr.dart';
 import '../data/data_notifications_settings.dart';

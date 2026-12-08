@@ -1,6 +1,6 @@
 import 'package:artrit/pages/page_tests_biochemical_edit.dart';
 import 'package:artrit/widget_another/tests_biochemical_view_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_tests_biochemical.dart';
 import '../data/data_tests_biochemical.dart';
 import '../data/data_tests_biochemical_list.dart';

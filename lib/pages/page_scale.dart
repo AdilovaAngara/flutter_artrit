@@ -10,7 +10,7 @@ import 'package:artrit/pages/page_scale_das28.dart';
 import 'package:artrit/pages/page_scale_doctor.dart';
 import 'package:artrit/pages/page_scale_jadas71.dart';
 import 'package:artrit/pages/page_scale_main_patient.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../my_functions.dart';
 import '../roles.dart';
 import '../secure_storage.dart';

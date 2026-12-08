@@ -5,7 +5,7 @@ import 'package:artrit/api/api_spr.dart';
 import 'package:artrit/data/data_doctor.dart';
 import 'package:artrit/data/data_spr_item.dart';
 import 'package:collection/collection.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_doctor.dart';
 import '../data/data_diagnoses.dart';
 import '../data/data_patient_register.dart';

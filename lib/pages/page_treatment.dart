@@ -3,7 +3,7 @@ import 'package:artrit/data/data_treatment_rehabilitations.dart';
 import 'package:artrit/pages/page_treatment_medicaments.dart';
 import 'package:artrit/pages/page_treatment_rehabilitation.dart';
 import 'package:artrit/pages/page_treatment_side_effects.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../api/api_treatment_medicaments.dart';
 import '../api/api_treatment_side_effects.dart';
 import '../data/data_treatment_medicaments.dart';

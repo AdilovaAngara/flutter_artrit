@@ -30,7 +30,7 @@ class DataScaleDas28 {
   Map<String, dynamic> toJson() => {
     "Id": id,
     "PatientId": patientId,
-    "CalculateDate": calculateDate?.toIso8601String(),
+    "CalculateDate": calculateDate.toIso8601String(),
     "IndexResult": indexResult,
     "CreatedOn": createdOn?.toIso8601String(),
   };
