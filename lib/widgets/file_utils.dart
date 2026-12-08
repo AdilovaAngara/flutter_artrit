@@ -54,11 +54,14 @@ class FileUtils {
         final tempFilePath = await saveTempFile(fileData, fileName);
 
         final xFile = XFile(tempFilePath, name: fileName);
-        await Share.shareXFiles(
-          [xFile],
-          subject: fileName,
-          text: 'Сохранить файл $fileName',
+        await SharePlus.instance.share(
+          ShareParams(
+            files: [xFile],
+            subject: fileName,
+            text: 'Сохранить файл $fileName',
+          ),
         );
+
         filePath = tempFilePath;
       }
       return filePath;

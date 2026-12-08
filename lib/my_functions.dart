@@ -408,7 +408,6 @@ dynamic formatDouble(dynamic value, {int? fixedCount}) {
   }
 }
 
-
 void scrollToContext(BuildContext context) {
   Scrollable.ensureVisible(
     context,
@@ -416,7 +415,6 @@ void scrollToContext(BuildContext context) {
     curve: Curves.easeOutExpo,
   );
 }
-
 
 TimeOfDay getMoscowTime() {
   DateTime now = DateTime.now().toUtc().add(Duration(hours: 3));
@@ -457,7 +455,6 @@ DateTime? convertStrToDate(String? dateString) {
   DateFormat dateFormat = DateFormat('dd.MM.yyyy');
   return dateFormat.parse(dateString);
 }
-
 
 DateTime? convertStrToDateTime(String? dateString) {
   if (dateString == null || dateString.isEmpty) return null;
