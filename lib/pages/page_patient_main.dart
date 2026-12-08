@@ -351,7 +351,7 @@ class PagePatientMainState extends State<PagePatientMain> {
                               ),
                             ],
                           ),
-                    iconTrailing: FontAwesomeIcons.clock,
+                    iconTrailing: FontAwesomeIcons.clock.data,
                     colorIconTrailing: Colors.grey,
                     shapeParam: 0.0,
                     padding: 0.0,

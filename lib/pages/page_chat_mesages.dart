@@ -3,7 +3,7 @@ import 'package:artrit/data/data_chat_add_message.dart';
 import 'package:artrit/theme.dart';
 import 'package:artrit/widget_another/chat_message_widget.dart';
 import 'package:artrit/widgets/show_message.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../api/api_chat.dart';

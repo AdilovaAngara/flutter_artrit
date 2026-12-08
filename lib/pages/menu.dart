@@ -308,29 +308,29 @@ extension EnumMenuExtension on EnumMenu {
       case EnumMenu.homeDoctor:
         return Icons.home;
       case EnumMenu.profilePatient:
-        return FontAwesomeIcons.solidUser;
+        return FontAwesomeIcons.solidUser.data;
       case EnumMenu.profileDoctor:
-        return FontAwesomeIcons.userDoctor;
+        return FontAwesomeIcons.userDoctor.data;
       case EnumMenu.chat:
-        return FontAwesomeIcons.message;
+        return FontAwesomeIcons.message.data;
       case EnumMenu.anamnesis:
-        return FontAwesomeIcons.bookMedical;
+        return FontAwesomeIcons.bookMedical.data;
       case EnumMenu.inspections:
-        return FontAwesomeIcons.stethoscope;
+        return FontAwesomeIcons.stethoscope.data;
       case EnumMenu.tests:
-        return FontAwesomeIcons.flask;
+        return FontAwesomeIcons.flask.data;
       case EnumMenu.researches:
-        return FontAwesomeIcons.notesMedical;
+        return FontAwesomeIcons.notesMedical.data;
       case EnumMenu.treatment:
-        return FontAwesomeIcons.capsules;
+        return FontAwesomeIcons.capsules.data;
       case EnumMenu.tuberculosis:
-        return FontAwesomeIcons.bacteria;
+        return FontAwesomeIcons.bacteria.data;
       case EnumMenu.vaccination:
-        return FontAwesomeIcons.shieldVirus;
+        return FontAwesomeIcons.shieldVirus.data;
       case EnumMenu.questionnaire:
-        return FontAwesomeIcons.solidStar;
+        return FontAwesomeIcons.solidStar.data;
       case EnumMenu.scale:
-        return FontAwesomeIcons.arrowUpRightDots;
+        return FontAwesomeIcons.arrowUpRightDots.data;
       case EnumMenu.report:
         return Icons.list_alt_outlined;
       case EnumMenu.library:
@@ -338,13 +338,13 @@ extension EnumMenuExtension on EnumMenu {
       case EnumMenu.settings:
         return Icons.settings;
       case EnumMenu.help:
-        return FontAwesomeIcons.question;
+        return FontAwesomeIcons.question.data;
       case EnumMenu.info:
         return Icons.info;
       case EnumMenu.logOut:
         return Icons.logout;
       case EnumMenu.patients:
-        return FontAwesomeIcons.users;
+        return FontAwesomeIcons.users.data;
       case EnumMenu.notificationsSettings:
         return Icons.notifications_on_sharp;
     }

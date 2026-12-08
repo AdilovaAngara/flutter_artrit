@@ -3,7 +3,7 @@ import 'dart:io';
 import 'dart:typed_data';
 import 'package:charset_converter/charset_converter.dart';
 import 'package:file_picker/file_picker.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:flutter_exif_rotation/flutter_exif_rotation.dart';
 import '../file_methods.dart';
@@ -232,15 +232,28 @@ class FilePickerWidget {
 
   // Выбор документов
   Future<void> _pickDocument() async {
-    FilePickerResult? result = await FilePicker.platform.pickFiles(
-      type: FileType.custom,
-      allowedExtensions: FileMethods.documentAllowedExtensions,
-      allowMultiple: !onlyOneFile,
-    );
-    if (result != null && result.files.isNotEmpty) {
+
+    List<PlatformFile> files;
+
+    if (onlyOneFile) {
+      // Выбор одного файла: используем pickFile() (возвращает PlatformFile?)
+      final singleFile = await FilePicker.pickFile(
+        type: FileType.custom,
+        allowedExtensions: FileMethods.documentAllowedExtensions,
+      );
+      files = singleFile != null ? [singleFile] : [];
+    } else {
+      // Выбор нескольких файлов: используем pickFiles() (по умолчанию allowMultiple=true)
+      files = await FilePicker.pickFiles(
+        type: FileType.custom,
+        allowedExtensions: FileMethods.documentAllowedExtensions,
+      );
+    }
+
+    if (files.isNotEmpty) {
       _setLoading(true);
-      List<FileItems> files = [];
-      for (var file in result.files.where((file) => file.path != null)) {
+      List<FileItems> resultFiles = [];
+      for (var file in files.where((file) => file.path != null)) {
         File f = File(file.path!);
         if (file.extension == FileFormat.txt.extension) {
           // Читаем и перезаписываем как UTF-8
@@ -263,12 +276,12 @@ class FilePickerWidget {
             }
           }
         }
-        files.add(FileItems(
+        resultFiles.add(FileItems(
           fileName: file.name,
           file: f,
         ));
       }
-      await _uploadFiles(files);
+      await _uploadFiles(resultFiles);
       _setLoading(false);
     }
   }

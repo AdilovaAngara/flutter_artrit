@@ -1,3 +1,16 @@
+// Workaround: плагин media_store_plus заброшен (compileSdk 33), а его
+// androidx-зависимости требуют SDK 34+. Поднимаем ему compileSdk.
+// Блок должен стоять ДО evaluationDependsOn, иначе afterEvaluate
+// регистрируется слишком поздно ("project is already evaluated").
+subprojects {
+    afterEvaluate { project ->
+        if (project.name == "media_store_plus" && project.hasProperty("android")) {
+            project.android.compileSdkVersion = 37
+        }
+    }
+}
+
+
 allprojects {
     repositories {
         google()
@@ -16,3 +29,4 @@ subprojects {
 tasks.register("clean", Delete) {
     delete rootProject.buildDir
 }
+

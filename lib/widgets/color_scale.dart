@@ -28,7 +28,7 @@ class ThreeColorScaleState extends State<ThreeColorScale> {
             ),
             SizedBox(width: 10),
             Icon(
-              FontAwesomeIcons.bolt,
+              FontAwesomeIcons.bolt.data,
               color: Colors.red.shade300,
               size: 20,
             ),

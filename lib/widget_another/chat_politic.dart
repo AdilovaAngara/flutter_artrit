@@ -19,8 +19,8 @@ class ChatPolitic extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const icon = Icon(
-      FontAwesomeIcons.squareCheck,
+    var icon = Icon(
+      FontAwesomeIcons.squareCheck.data,
       size: 18,
       color: Colors.deepPurpleAccent,
     );

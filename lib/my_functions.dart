@@ -8,7 +8,6 @@ import 'package:artrit/pages/page_dynamic.dart';
 import 'package:artrit/routes.dart';
 import 'package:artrit/secure_storage.dart';
 import 'package:artrit/theme.dart';
-import 'package:artrit/widgets/banners.dart' as WidgetBanners;
 import 'package:artrit/widgets/show_dialog_back.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -21,6 +20,7 @@ import 'data/data_dynamic.dart';
 import 'data/data_inspections.dart';
 import 'data/data_spr_item.dart';
 import 'data/data_treatment_medicaments.dart';
+import 'widgets/banners.dart' as WidgetBanners;
 
 
 Center notDataWidget = Center(
@@ -584,10 +584,10 @@ Color getColor(var value) {
 }
 
 IconData getIcon(int value) {
-  if (value == 0) return FontAwesomeIcons.solidFaceSmileBeam;
-  if (value < 30) return FontAwesomeIcons.solidFaceSmile;
-  if (value < 70) return FontAwesomeIcons.solidFaceMeh;
-  return FontAwesomeIcons.solidFaceFrownOpen;
+  if (value == 0) return FontAwesomeIcons.solidFaceSmileBeam.data;
+  if (value < 30) return FontAwesomeIcons.solidFaceSmile.data;
+  if (value < 70) return FontAwesomeIcons.solidFaceMeh.data;
+  return FontAwesomeIcons.solidFaceFrownOpen.data;
 }
 
 // Кастомный форматтер для цифр и запятой

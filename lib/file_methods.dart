@@ -97,14 +97,14 @@ class FileMethods {
   static IconData getDocIcon(String path) {
     String extension = getFileExtension(path);
     return extension == FileFormat.pdf.extension
-        ? FontAwesomeIcons.filePdf
+        ? FontAwesomeIcons.filePdf.data
         : [FileFormat.docx.extension, FileFormat.doc.extension].contains(
         extension)
-        ? FontAwesomeIcons.fileWord
+        ? FontAwesomeIcons.fileWord.data
         : [FileFormat.xlsx.extension, FileFormat.xls.extension].contains(
         extension)
-        ? FontAwesomeIcons.fileExcel
-        : FontAwesomeIcons.fileLines;
+        ? FontAwesomeIcons.fileExcel.data
+        : FontAwesomeIcons.fileLines.data;
   }
 
 

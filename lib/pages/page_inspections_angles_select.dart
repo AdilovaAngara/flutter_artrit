@@ -162,7 +162,7 @@ class PageInspectionsAnglesSelectState extends State<PageInspectionsAnglesSelect
                                 ),
                                 ButtonWidget(
                                   labelText: '',
-                                  icon: (_listImageAndId[index].isFavorite) ? FontAwesomeIcons.solidHeart : FontAwesomeIcons.heart,
+                                  icon: (_listImageAndId[index].isFavorite) ? FontAwesomeIcons.solidHeart.data : FontAwesomeIcons.heart.data,
                                   iconColor: (_listImageAndId[index].isFavorite) ? Colors.red : Colors.grey,
                                   iconSize: 40,
                                   iconAlignment: IconAlignment.start,

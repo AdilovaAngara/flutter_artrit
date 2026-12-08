@@ -221,8 +221,8 @@ class ChatMessageWidget extends StatelessWidget {
                                     },
                                     child: Row(
                                       children: [
-                                        const Icon(
-                                          FontAwesomeIcons.file,
+                                        Icon(
+                                          FontAwesomeIcons.file.data,
                                           color: Colors.black,
                                         ),
                                         const SizedBox(width: 10),
@@ -264,7 +264,7 @@ class ChatMessageWidget extends StatelessWidget {
                               /// Отметка о прочтении сообщения
                               if (message.artritFromId == userId)
                               Icon(
-                                message.isRead ? FontAwesomeIcons.checkDouble : Icons.check,
+                                message.isRead ? FontAwesomeIcons.checkDouble.data : Icons.check,
                                 size: 13,
                                 color: Colors.grey.shade400,
                               ),

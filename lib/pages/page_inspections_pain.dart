@@ -62,7 +62,7 @@ class PageInspectionsPainState extends State<PageInspectionsPain> {
                 ),
                 SizedBox(width: 10),
                 Icon(
-                  FontAwesomeIcons.bolt,
+                  FontAwesomeIcons.bolt.data,
                   color: Colors.red.shade300,
                   size: 20,
                 ),
