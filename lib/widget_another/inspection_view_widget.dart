@@ -186,14 +186,14 @@ class InspectionViewWidgetState extends State<InspectionViewWidget> {
           },
         ),
         LabelJoinWidget(
-          labelText: 'Уренняя скованность',
+          labelText: 'Утренняя скованность',
           value: widget.thisData.utscov,
           unit: 'мин.',
           isNorma: widget.thisData.utscov == null ? true : widget.thisData.utscov! < 15 ? true : false,
           onPressed: () {
             navigateToPageDynamic(
               context,
-              title: 'Уренняя скованность',
+              title: 'Утренняя скованность',
               thisData: widget.allData.map((item) {
                 return DataDynamic(
                     date: convertStrToDateTime(convertTimestampToDateTime(item.date!)),
